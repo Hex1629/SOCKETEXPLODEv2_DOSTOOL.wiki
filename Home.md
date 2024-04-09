@@ -1,2 +1,16 @@
-# SOCKETEXPLODEv2_DOSTOOL
-Welcome to wiki Page
+# Welcome to wiki Page
+THIS WIKI PAGE IT TEMPORARY ( **WILL BE CHANGE SOON** )
+#
+### TAG MEAN ?
+ #INFO  IT MEAN INFORMATION FOR USE
+ #LIST  LIST AVAILABLE
+# 
+* _Wiki_
+  * BANNER
+    * [**Custom-Prompt**](https://github.com/Hex1629/SOCKETEXPLODEv2_DOSTOOL/wiki/Custom-Prompt) TAG #INFO
+      * Availability Text Format for effect!
+        * [**FORMAT-EFFECT**](https://github.com/Hex1629/SOCKETEXPLODEv2_DOSTOOL/wiki/Custom-Prompt#availability-text-format-for-effect) #INFO #LIST
+      * Color-256
+        * [**COLOR-256**](https://github.com/Hex1629/SOCKETEXPLODEv2_DOSTOOL/wiki/Custom-Prompt#docment-about-color-256--available-) #LIST
+  * ATTACK
+    * [**HUB**](https://github.com/Hex1629/SOCKETEXPLODEv2_DOSTOOL/wiki/Methods) TAG #INFO #LIST
