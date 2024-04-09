@@ -15,3 +15,4 @@ THIS WIKI PAGE IT TEMPORARY ( **WILL BE CHANGE SOON** )
         * [**COLOR-256**](https://github.com/Hex1629/SOCKETEXPLODEv2_DOSTOOL/wiki/Custom-Prompt#docment-about-color-256--available-) #LIST
   * ATTACK
     * [**HUB**](https://github.com/Hex1629/SOCKETEXPLODEv2_DOSTOOL/wiki/Methods) TAG #INFO #LIST
+      * [**INSIDE_METHOD**](https://github.com/Hex1629/SOCKETEXPLODEv2_DOSTOOL/wiki/INFO%E2%80%90METHODS)
