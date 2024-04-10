@@ -9,6 +9,7 @@ THIS WIKI PAGE IT TEMPORARY ( **WILL BE CHANGE SOON** )
 * _Wiki_
   * HELP
     * [**HOW_TO_RUN ON WINDOWS**](https://github.com/Hex1629/SOCKETEXPLODEv2_DOSTOOL/wiki/record%E2%80%90thing#how-to-running--windows-)
+    * [**HOW_TO_RUN ON REPLIT**](https://github.com/Hex1629/SOCKETEXPLODEv2_DOSTOOL/wiki/record%E2%80%90thing#how-to-running--replit-)
   * BANNER
     * [**Custom-Prompt**](https://github.com/Hex1629/SOCKETEXPLODEv2_DOSTOOL/wiki/Custom-Prompt) TAG #INFO
       * Availability Text Format for effect!
