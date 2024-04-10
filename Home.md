@@ -7,6 +7,8 @@ THIS WIKI PAGE IT TEMPORARY ( **WILL BE CHANGE SOON** )
  #LIST  LIST AVAILABLE
 # 
 * _Wiki_
+  * HELP
+    * [**HOW_TO_RUN ON WINDOWS**](https://github.com/Hex1629/SOCKETEXPLODEv2_DOSTOOL/wiki/record-thing)
   * BANNER
     * [**Custom-Prompt**](https://github.com/Hex1629/SOCKETEXPLODEv2_DOSTOOL/wiki/Custom-Prompt) TAG #INFO
       * Availability Text Format for effect!
